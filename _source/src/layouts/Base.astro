@@ -4,6 +4,7 @@ import { HREFLANG, HTML_LANG, LANGS, LANG_COOKIE, LANG_COOKIE_MAX_AGE, OG_LOCALE
 import { t } from "../i18n/ui";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import Metrika from "../components/Metrika.astro";
 
 interface Props {
   lang: Lang;
@@ -29,6 +30,7 @@ const langParamScript = `(function(){var q=new URLSearchParams(location.search),
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Metrika />
     <script is:inline set:html={langParamScript} />
     <script is:inline>
       // Blocks are only hidden if we can actually reveal them again: no observer or

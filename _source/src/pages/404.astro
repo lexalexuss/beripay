@@ -4,6 +4,7 @@
 import "../styles/global.css";
 import { LANGS, LANG_COOKIE, localePath } from "../i18n/config";
 import { t } from "../i18n/ui";
+import Metrika from "../components/Metrika.astro";
 ---
 
 <!doctype html>
@@ -11,6 +12,7 @@ import { t } from "../i18n/ui";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Metrika />
     <meta name="robots" content="noindex" />
     <title>404 · BeriPay</title>
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
