@@ -17,8 +17,7 @@ O Administrador fornece ao Utilizador exclusivamente interação de tecnologia d
 
 1.5. O Serviço opera estritamente sob o modelo funcional **“Spend-Only”** (pagamento exclusivo sem dinheiro de bens e serviços fora da Federação Russa). As funções de levantamento de dinheiro (caixas automáticos/ATM), transferências entre particulares (P2P) e levantamento de fundos para contas bancárias dos Utilizadores **não estão previstas na arquitetura do Serviço e são estritamente proibidas**.
 
-1.6. O Titular do Cartão Virtual é uma pessoa coletiva que participa no respetivo programa de cartões e em nome da qual o Banco Emissor emite Cartões Virtuais no âmbito das relações contratuais entre os participantes nesse programa.
-
+1.6. O Titular do Cartão Virtual é a pessoa coletiva em nome da qual o Banco Emissor emitiu o Cartão Virtual no âmbito do respetivo programa de cartões.\
 O Utilizador pode utilizar o Cartão Virtual dentro dos limites estabelecidos e em conformidade com as condições do respetivo programa de cartões. O Utilizador não adquire o estatuto de Titular do Cartão Virtual.
 
 ## 2. Aceitação da Oferta e Objeto do Contrato
