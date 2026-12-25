@@ -17,6 +17,10 @@ The Administrator provides the User strictly with information technology functio
 
 1.5. The Service operates strictly under a **“Spend-Only”** functional model (strictly non-cash payments for goods and services outside the Russian Federation). Cash withdrawal functions (ATM), person-to-person transfers (P2P), and fund withdrawals to Users' bank accounts are **not provided for by the architecture of the Service and are strictly prohibited**.
 
+1.6. The Virtual Cardholder is a legal entity that participates in the relevant card program and in whose name the Issuing Bank issues Virtual Cards under the contractual arrangements between the participants in that card program.
+
+The User may use the Virtual Card within the established limits and in accordance with the terms of the relevant card program. The User does not acquire the status of Virtual Cardholder.
+
 ## 2. Acceptance of the Offer and Subject Matter of the Agreement
 
 2.1. Acceptance of this Offer (full and unconditional acceptance of its terms) is effected by the User performing any of the following actions:
